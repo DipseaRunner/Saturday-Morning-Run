@@ -1,0 +1,19 @@
+/* Saturday Morning Run: phone layout for the older pages (added Dec 2026).
+   Everything here is for phone-width screens only; computers keep the original look. */
+@media (max-width: 600px) {
+  body#slide, body#index { margin: 0; }
+  .smr-top { position: sticky; top: 0; z-index: 50; background: #000; padding: 4px 0 2px; }
+  body#slide .smr-ttl { display: none; }
+  body#slide .smalltxt, body#slide .smalltxt font { font-size: 17px !important; line-height: 1.45; }
+  body#index .smalltxt, body#index .smalltxt font { font-size: 15px !important; }
+  body[id] .smr-fit { max-width: calc(100vw - 8px) !important; height: auto !important; }
+  .smr-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; margin: 0 auto 20px; }
+  .smr-cell { width: 32vw; text-align: center; }
+  .smr-cell table { width: 100% !important; }
+  .smr-cell td[style*="dia.gif"] { width: 32vw !important; height: 32vw !important; background-size: 100% 100% !important; }
+  .smr-cell img.image { max-width: 86%; max-height: 27vw; width: auto; height: auto; }
+  body:not([id]) { margin: 4px; }
+  body:not([id]) table { width: 100% !important; table-layout: fixed; }
+  body:not([id]) td { overflow-wrap: anywhere; }
+  body:not([id]) img { max-width: 100% !important; height: auto !important; }
+}
