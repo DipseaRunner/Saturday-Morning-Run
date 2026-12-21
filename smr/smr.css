@@ -16,4 +16,5 @@
   body:not([id]) table { width: 100% !important; table-layout: fixed; }
   body:not([id]) td { overflow-wrap: anywhere; }
   body:not([id]) img { max-width: 100% !important; height: auto !important; }
+  body:not([id]) img[height="2"] { height: 2px !important; }
 }

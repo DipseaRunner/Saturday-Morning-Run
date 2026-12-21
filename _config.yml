@@ -1,0 +1,6 @@
+# GitHub Pages normally skips folders whose names start with "_".
+# These hold images the pages use (e.g. the horizontal rules), so publish them.
+include:
+  - _themes
+  - _derived
+  - _overlay
